@@ -1,0 +1,6 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "tanstack-start-poppy",
+  "description": "Poppy discovery and OAuth protected resource metadata for TanStack Start",
+  "excludeFolders": [".github", "fixture", "scripts", "tests", "dist"]
+}
