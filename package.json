@@ -1,7 +1,7 @@
 {
   "name": "tanstack-start-poppy",
   "version": "0.1.0",
-  "description": "Poppy discovery and OAuth protected resource metadata for TanStack Start",
+  "description": "TanStack Start middleware and file routes for Personal Agent Protocol (Poppy 1.0) discovery at /.well-known/poppy.json and RFC 9728 OAuth metadata.",
   "license": "MIT",
   "engines": {
     "node": ">=22.12.0"
@@ -17,7 +17,11 @@
     "personal-agent-protocol",
     "well-known",
     "ai-agents",
-    "oauth"
+    "oauth",
+    "poppy.json",
+    "agent-discovery",
+    "rfc9728",
+    "oauth-protected-resource"
   ],
   "type": "module",
   "sideEffects": false,
@@ -54,18 +58,21 @@
     "@types/node": "26.6.12",
     "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "miniflare": "5.20261210.1",
+    "miniflare": "5.20261217.1",
     "publint": "0.3.25",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "srvx": "1.0.11",
     "tsdown": "0.23.11",
     "typescript": "5.9.3",
-    "vite": "8.4.4"
+    "vite": "8.4.5"
   },
   "homepage": "https://github.com/switchfrog/tanstack-start-poppy#readme",
   "bugs": "https://github.com/switchfrog/tanstack-start-poppy/issues",
   "publishConfig": {
     "access": "public"
+  },
+  "dependencies": {
+    "poppy-core": "^0.1.0"
   }
 }

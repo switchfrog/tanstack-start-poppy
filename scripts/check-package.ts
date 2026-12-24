@@ -15,7 +15,12 @@ try {
   writeFileSync(resolve(cwd, "package.json"), '{"type":"module","private":true}');
   copyFileSync("scripts/smoke.ts", resolve(cwd, "smoke.ts"));
   const options = { cwd, stdio: "inherit" } as const;
-  execFileSync("npm", ["install", "--ignore-scripts", "--prefix", cwd, archive], options);
+  const core = process.argv[2];
+  execFileSync(
+    "npm",
+    ["install", "--ignore-scripts", "--prefix", cwd, archive, ...(core ? [resolve(core)] : [])],
+    options,
+  );
   execFileSync(
     "tsc",
     [

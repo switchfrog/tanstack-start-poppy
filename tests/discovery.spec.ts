@@ -231,6 +231,12 @@ test("Poppy conversation endpoints must support appending /{id}/messages", () =>
   }
 });
 
+test("hidden or inherited settings cannot silently re-enable discovery", () => {
+  const hidden = Object.defineProperty({ organization }, "enabled", { value: false });
+  const inherited = Object.assign(Object.create({ enabled: false }), { organization });
+  for (const options of [hidden, inherited]) assert.throws(() => poppy(options), TypeError);
+});
+
 test("rejects ambiguous input before registering middleware", () => {
   for (const extra of [
     { hosts: [] },

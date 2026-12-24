@@ -1,6 +1,6 @@
 {
   "$schema": "https://context7.com/schema/context7.json",
   "projectTitle": "tanstack-start-poppy",
-  "description": "Poppy discovery and OAuth protected resource metadata for TanStack Start",
+  "description": "TanStack Start middleware and file routes for Personal Agent Protocol (Poppy 1.0) discovery at /.well-known/poppy.json and RFC 9728 OAuth metadata.",
   "excludeFolders": [".github", "fixture", "scripts", "tests", "dist"]
 }
